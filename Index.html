@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qanoon Rahnuma – Legal Awareness &amp; Remedies Portal</title>
+<meta name="claude:search" content="Qanoon Rahnuma is a legal awareness website for ordinary people in Pakistan, made by the Department of Law, Islamia University Bahawalpur, Bahawalnagar Campus. Type your problem in English, Urdu, Punjabi or Roman Urdu and get the law, step-by-step procedure and punishments for FIR, cyber crime, harassment, domestic violence and fundamental rights. It has a 3D scales-of-justice front page in green and gold with a language switch.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Fraunces:wght@600;800&family=Hind:wght@400;600&display=swap">
+<style>
+:root{--bg:#f6f8f4;--fg:#14281d;--card:rgba(255,255,255,.78);--g:#0b5d3b;--gold:#b8901f;--line:rgba(11,93,59,.2);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07150e;--fg:#eaf3ec;--card:rgba(20,45,32,.72);--g:#3fbf85;--gold:#e0b64a;--line:rgba(224,182,74,.25)}}
+:root[data-theme="dark"]{--bg:#07150e;--fg:#eaf3ec;--card:rgba(20,45,32,.72);--g:#3fbf85;--gold:#e0b64a;--line:rgba(224,182,74,.25)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Hind,"Noto Nastaliq Urdu",system-ui,sans-serif}
+[dir=rtl] body,body[dir=rtl]{font-family:"Noto Nastaliq Urdu",Hind,serif;line-height:2.1}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+body[dir=rtl] h1,body[dir=rtl] h2,body[dir=rtl] h3{font-family:"Noto Nastaliq Urdu",serif;line-height:1.9}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;gap:.5rem;justify-content:space-between;align-items:center;padding:calc(.5rem + env(safe-area-inset-top,0px)) 1rem .5rem;background:var(--card);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar b{font-family:Fraunces,serif;color:var(--g)}
+.sw button,.tg{border:1px solid var(--g);background:transparent;color:var(--fg);padding:.25rem .7rem;border-radius:99px;margin:0 2px;font-size:15px}
+.sw button.on{background:var(--g);color:#fff}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 70% 40%,rgba(184,144,31,.25),transparent 60%),linear-gradient(160deg,#06351f,#0b5d3b 55%,#06251a);color:#fff}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+.hc{position:relative;z-index:2;max-width:620px;padding:6rem 1.2rem 3rem;margin-inline-start:min(6vw,5rem)}
+.hc h1{font-size:clamp(2.2rem,6vw,4rem);margin:.2em 0}
+.dept{color:#f0d27a;font-weight:600}
+.team{font-size:15px;opacity:.92;margin-top:1rem;border-inline-start:3px solid var(--gold);padding-inline-start:.8rem}
+.btn{display:inline-block;border:0;border-radius:12px;padding:.8rem 1.4rem;margin:.4rem .4rem .4rem 0;font-weight:600;background:var(--gold);color:#1b1500}
+.btn.alt{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+main{max-width:980px;margin:0 auto;padding:2rem 1.1rem 4rem}
+.box{display:flex;gap:.5rem;margin:1rem 0}
+.box input{flex:1;font:inherit;padding:1rem;border-radius:14px;border:2px solid var(--g);background:var(--card);color:var(--fg);min-width:0}
+.box .btn{margin:0;background:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.2rem;backdrop-filter:blur(10px)}
+.cat{cursor:pointer;text-align:start;color:var(--fg);font-size:19px;transition:transform .2s,border-color .2s}
+.cat:hover{transform:translateY(-4px) rotateX(6deg);border-color:var(--gold)}
+.cat small{display:block;opacity:.7;font-size:14px}
+.issue{margin:1rem 0}
+.issue h3{color:var(--g)}
+details{border-top:1px solid var(--line);padding:.6rem 0}
+summary{font-weight:600;cursor:pointer}
+.st{list-style:none;padding:0;margin:.6rem 0;border-inline-start:3px solid var(--g)}
+.st li{padding:.4rem .8rem;display:flex;gap:.6rem;align-items:flex-start}
+.st input{width:22px;height:22px;margin-top:.45rem;accent-color:var(--g);flex:none}
+.st li.d span{opacity:.55;text-decoration:line-through}
+.pg{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.pg i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s}
+.fab{position:fixed;bottom:calc(1rem + env(safe-area-inset-bottom,0px));inset-inline-end:1rem;z-index:30;background:#c0262d;color:#fff;border:0;border-radius:99px;padding:.8rem 1.2rem;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+#em{position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom,0px));inset-inline-end:1rem;z-index:30;display:none;width:min(320px,calc(100vw - 2rem))}
+#em a{display:flex;justify-content:space-between;padding:.5rem 0;border-bottom:1px solid var(--line);color:var(--g);font-weight:700;text-decoration:none}
+footer{padding:2rem 1.2rem 5rem;text-align:center;font-size:15px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (max-width:700px){.hc{margin:0;padding-top:12rem}}
+</style>
+</head>
+<body>
+<div class="bar"><b>Qanoon Rahnuma</b><span class="sw" id="sw"></span><button class="tg" id="th" aria-label="Light or dark mode">◐</button></div>
+
+<section class="hero">
+<canvas id="cv" aria-hidden="true"></canvas>
+<div class="hc">
+<p class="dept" data-i="dept"></p>
+<h1 data-i="tag"></h1>
+<p>Qanoon Rahnuma – Legal Awareness &amp; Remedies Portal</p>
+<a class="btn" href="#find" data-i="explain"></a><a class="btn alt" href="#" id="eb" data-i="emerg"></a>
+<div class="team"><div><span data-i="hod"></span>: Prof. Umer Lakhwara</div><div data-i="team"></div>Ali Raza · Ibrar Ahmed · M. Danyal · Areeba Yousaf · Saman Kosur · Kawish Shukran</div>
+</div>
+</section>
+
+<main>
+<h2 id="find" data-i="explain"></h2>
+<div class="box"><input id="q" type="search" data-ph="ph" aria-label="Describe your problem"><button class="btn" id="go" data-i="go"></button></div>
+<div id="res"></div>
+<h2 data-i="cats"></h2>
+<div class="grid" id="cats"></div>
+</main>
+
+<button class="fab" id="fab" data-i="emerg"></button>
+<div class="card" id="em"></div>
+<footer><p data-i="disc"></p><p data-i="dept"></p><p>Ali Raza · Ibrar Ahmed · M. Danyal · Areeba Yousaf · Saman Kosur · Kawish Shukran</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const T={
+en:{dept:"Department of Law, Islamia University Bahawalpur, Bahawalnagar Campus",tag:"Know Your Rights. Know Your Remedies.",hod:"Head of Department",team:"Project team",explain:"Explain my problem",emerg:"Emergency help",ph:"Write your problem in your own words…",go:"Search",cats:"Areas of law",steps:"Step-by-step procedure",law:"Law that applies",pun:"Punishment and fine",none:"No match found. Please choose one of the areas below.",disc:"For awareness only. This is not a substitute for a lawyer’s advice. Check all sections against the official bare acts [verify].",soon:"Coming soon",hel:"Emergency numbers",done:"done"},
+ur:{dept:"شعبۂ قانون، اسلامیہ یونیورسٹی بہاولپور، بہاولنگر کیمپس",tag:"اپنے حقوق جانیں۔ اپنے قانونی راستے جانیں۔",hod:"صدرِ شعبہ",team:"پراجیکٹ ٹیم",explain:"میرا مسئلہ بتائیں",emerg:"ہنگامی مدد",ph:"اپنا مسئلہ اپنے الفاظ میں لکھیں…",go:"تلاش",cats:"قانون کے شعبے",steps:"مرحلہ وار طریقہ",law:"متعلقہ قانون",pun:"سزا اور جرمانہ",none:"کوئی نتیجہ نہیں ملا۔ نیچے دیے گئے شعبوں میں سے منتخب کریں۔",disc:"یہ صرف آگاہی کے لیے ہے، وکیل کے مشورے کا متبادل نہیں۔ تمام دفعات سرکاری ایکٹ سے تصدیق کریں [verify]۔",soon:"جلد شامل ہوگا",hel:"ہنگامی نمبر",done:"مکمل"},
+pa:{dept:"شعبۂ قانون، اسلامیہ یونیورسٹی بہاولپور، بہاولنگر کیمپس",tag:"آپنے حق جانو۔ آپنے قانونی راہ جانو۔",hod:"صدرِ شعبہ",team:"پراجیکٹ ٹیم",explain:"میرا مسئلہ دسو",emerg:"ایمرجنسی مدد",ph:"آپنا مسئلہ آپنے لفظاں وچ لکھو…",go:"لبھو",cats:"قانون دے حصے",steps:"قدم بہ قدم طریقہ",law:"لاگو ہون والا قانون",pun:"سزا تے جرمانہ",none:"کجھ نئیں لبھیا۔ تھلے دتے حصیاں وچوں چنو۔",disc:"ایہہ صرف آگاہی لئی اے، وکیل دے مشورے دی تھاں نئیں۔ ساریاں دفعات سرکاری ایکٹ نال پرکھو [verify]۔",soon:"جلدی شامل ہووے گا",hel:"ایمرجنسی نمبر",done:"مکمل"}};
+const CATS={rights:["Fundamental Rights","بنیادی حقوق","بنیادی حق"],women:["Women’s Rights","خواتین کے حقوق","زنانیاں دے حق"],harass:["Harassment","ہراسانی","تنگ کرنا (ہراسانی)"],cyber:["Cyber Crimes","سائبر جرائم","سائبر جرم"],fir:["FIR & Police","ایف آئی آر اور پولیس","ایف آئی آر تے پولیس"],family:["Family & Marriage","خاندان اور نکاح","خاندان تے نکاح"],crime:["Crimes & Bail","جرائم اور ضمانت","جرم تے ضمانت"],property:["Property & Tenancy","جائیداد اور کرایہ داری","جائیداد تے کرایہ داری"],labour:["Labour & Wages","مزدور اور اجرت","مزدور تے اجرت"],consumer:["Consumer & Public Offices","صارف اور سرکاری دفاتر","صارف تے سرکاری دفتر"],children:["Children","بچے","بال"],emerg:["Emergency Guide","ہنگامی رہنمائی","ایمرجنسی رہنمائی"]};
+const HELP=[["Police","15"],["Rescue 1122","1122"],["Punjab Women Helpline","1043"],["FIA Cyber Crime","1991"],["Human Rights Ministry","1099"]];
+// All legal content lives here. Order inside each item: [en, ur, pa]. Items marked [verify] must be checked against official bare acts.
+const ISSUES=[
+{id:"fir",cat:"fir",kw:"fir,police,station,complaint,refuse,nahi likh,report,thana,پولیس,تھانہ,درج,رپورٹ,نئیں لکھ",
+t:["Police are not registering my FIR","پولیس میری ایف آئی آر درج نہیں کر رہی","پولیس میری ایف آئی آر نئیں لکھ رہی"],
+law:["Section 154 CrPC: police must record information about a cognizable offence in the station’s book. If they refuse, Section 22-A(6) CrPC lets you apply to the Justice of Peace (Sessions Judge). [verify wording]","دفعہ 154 ضابطۂ فوجداری: قابلِ دست اندازی جرم کی اطلاع پر پولیس کو ایف آئی آر درج کرنا لازم ہے۔ انکار پر دفعہ 22-اے(6) کے تحت جسٹس آف پیس (سیشن جج) کو درخواست دی جا سکتی ہے۔ [verify]","دفعہ 154 ضابطۂ فوجداری: قابلِ دست اندازی جرم دی اطلاع تے پولیس نوں ایف آئی آر لکھنی لازم اے۔ انکار تے دفعہ 22-اے(6) تحت جسٹس آف پیس (سیشن جج) نوں درخواست دتی جا سکدی اے۔ [verify]"],
+steps:[["Go to the police station of the area and give your complaint in writing. Keep a signed copy.","Ask for the free FIR copy. If it is a real offence, the FIR must be recorded.","If refused, send the same complaint to the SHO and the DPO/SP by registered post or email, and call 15.","File an application under Section 22-A(6) CrPC before the Justice of Peace (Sessions Judge) of your district, attaching your complaint.","The court can order the police to register the FIR. You can also complain on the Pakistan Citizen Portal. [verify]"],
+["اپنے علاقے کے تھانے جا کر تحریری درخواست دیں اور دستخط شدہ نقل رکھیں۔","ایف آئی آر کی مفت نقل مانگیں۔ حقیقی جرم ہو تو ایف آئی آر درج ہونا لازم ہے۔","انکار پر وہی درخواست رجسٹرڈ ڈاک یا ای میل سے ایس ایچ او اور ڈی پی او/ایس پی کو بھیجیں اور 15 پر کال کریں۔","اپنی درخواست لگا کر ضلع کے جسٹس آف پیس (سیشن جج) کو دفعہ 22-اے(6) کے تحت درخواست دیں۔","عدالت پولیس کو ایف آئی آر درج کرنے کا حکم دے سکتی ہے۔ آپ پاکستان سٹیزن پورٹل پر بھی شکایت کر سکتے ہیں۔ [verify]"],
+["آپنے علاقے دے تھانے جا کے لکھ کے درخواست دیو تے دستخطی کاپی رکھو۔","ایف آئی آر دی مفت کاپی منگو۔ اصل جرم ہووے تے ایف آئی آر لکھنی لازم اے۔","انکار تے ایہو درخواست رجسٹرڈ ڈاک یا ای میل راہیں ایس ایچ او تے ڈی پی او/ایس پی نوں بھیجو، تے 15 تے فون کرو۔","درخواست نال لا کے ضلع دے جسٹس آف پیس (سیشن جج) نوں دفعہ 22-اے(6) تحت درخواست دیو۔","عدالت پولیس نوں ایف آئی آر لکھن دا حکم دے سکدی اے۔ پاکستان سٹیزن پورٹل تے وی شکایت ہو سکدی اے۔ [verify]"]],
+pun:["Refusing to record a genuine FIR can lead to departmental action against the officer. [verify]","حقیقی ایف آئی آر درج نہ کرنے پر متعلقہ افسر کے خلاف محکمانہ کارروائی ہو سکتی ہے۔ [verify]","اصل ایف آئی آر نہ لکھن تے افسر خلاف محکمانہ کارروائی ہو سکدی اے۔ [verify]"]},
+{id:"cyber",cat:"cyber",kw:"hack,hacked,facebook,instagram,whatsapp,blackmail,photo,photos,fake profile,cyber,online,fraud,morph,ہیک,بلیک میل,تصویر,تصویریں,فیس بک,جعلی",
+t:["Hacking, blackmail or fake profile online","ہیکنگ، بلیک میلنگ یا جعلی پروفائل","ہیکنگ، بلیک میلنگ یا جعلی پروفائل"],
+law:["PECA 2016: s.3 unauthorised access; s.16 misuse of identity; s.20 offences against dignity; s.21 modesty and morphed images; s.24 cyber stalking. [verify – amended in 2025]","پیکا 2016: دفعہ 3 غیر مجاز رسائی؛ 16 شناخت کا غلط استعمال؛ 20 عزت کے خلاف جرائم؛ 21 حیا اور ترمیم شدہ تصاویر؛ 24 سائبر سٹاکنگ۔ [verify]","پیکا 2016: دفعہ 3 غیر مجاز رسائی؛ 16 شناخت دی بدخوری؛ 20 عزت خلاف جرم؛ 21 حیا تے بدلیاں تصویراں؛ 24 سائبر سٹاکنگ۔ [verify]"],
+steps:[["Do not pay the blackmailer and do not delete anything. Take screenshots with date, profile links and phone numbers.","Secure your accounts: change passwords, switch on 2-step login, report the profile to the platform.","Report to the FIA cyber crime wing: call 1991 or file an online complaint. [verify current agency and portal]","The agency checks your complaint, registers an inquiry or FIR, and can trace the accused and block content.","Case goes to the court under PECA. Keep your evidence and follow up with the investigating officer."],
+["بلیک میلر کو رقم نہ دیں اور کچھ ڈیلیٹ نہ کریں۔ تاریخ، پروفائل لنک اور نمبروں کے سکرین شاٹ لیں۔","اکاؤنٹ محفوظ کریں: پاس ورڈ بدلیں، ٹو سٹیپ لاگ اِن آن کریں، پلیٹ فارم پر پروفائل رپورٹ کریں۔","ایف آئی اے سائبر کرائم کو رپورٹ کریں: 1991 پر کال کریں یا آن لائن شکایت دیں۔ [verify]","ادارہ شکایت دیکھ کر انکوائری یا ایف آئی آر درج کرتا ہے اور ملزم کا سراغ اور مواد بلاک کر سکتا ہے۔","مقدمہ پیکا کے تحت عدالت میں جاتا ہے۔ ثبوت سنبھال کر رکھیں اور تفتیشی افسر سے رابطے میں رہیں۔"],
+["بلیک میلر نوں پیسے نہ دیو تے کجھ ڈیلیٹ نہ کرو۔ تاریخ، پروفائل لنک تے نمبراں دے سکرین شاٹ لوو۔","اکاؤنٹ محفوظ کرو: پاس ورڈ بدلو، ٹو سٹیپ لاگ اِن چالو کرو، پلیٹ فارم تے پروفائل رپورٹ کرو۔","ایف آئی اے سائبر کرائم نوں رپورٹ کرو: 1991 تے فون کرو یا آن لائن شکایت دیو۔ [verify]","ادارہ شکایت ویکھ کے انکوائری یا ایف آئی آر لکھدا اے تے ملزم دا کھرا لبھ کے مواد بلاک کر سکدا اے۔","مقدمہ پیکا تحت عدالت وچ جاندا اے۔ ثبوت سانبھ کے رکھو تے تفتیشی افسر نال رابطے وچ رہو۔"]],
+pun:["s.3: up to 3 months or fine up to Rs 50,000. s.16: up to 3 years or fine up to Rs 5 million. s.20: up to 3 years or fine up to Rs 1 million. s.21: up to 5 years or fine up to Rs 5 million (7 years if a minor). s.24: up to 3 years or fine up to Rs 1 million. [verify]","دفعہ 3: تین ماہ تک یا 50 ہزار روپے جرمانہ۔ دفعہ 16: تین سال تک یا 50 لاکھ جرمانہ۔ دفعہ 20: تین سال تک یا 10 لاکھ جرمانہ۔ دفعہ 21: پانچ سال تک یا 50 لاکھ جرمانہ (نابالغ ہو تو سات سال)۔ دفعہ 24: تین سال تک یا 10 لاکھ جرمانہ۔ [verify]","دفعہ 3: تن مہینے تک یا 50 ہزار جرمانہ۔ دفعہ 16: تن سال تک یا 50 لکھ جرمانہ۔ دفعہ 20: تن سال تک یا 10 لکھ جرمانہ۔ دفعہ 21: پنج سال تک یا 50 لکھ جرمانہ (نابالغ ہووے تے ست سال)۔ دفعہ 24: تن سال تک یا 10 لکھ جرمانہ۔ [verify]"]},
+{id:"work",cat:"harass",kw:"boss,office,work,workplace,harass,harassment,tang,job,colleague,ہراساں,ہراسانی,دفتر,باس,تنگ",
+t:["Harassment at my workplace","کام کی جگہ پر ہراسانی","کم دی تھاں تے تنگ کرنا"],
+law:["Protection against Harassment of Women at the Workplace Act 2010: every organisation must have a 3-member Inquiry Committee (at least one woman). Appeal lies to the Ombudsperson. [verify]","خواتین کو کام کی جگہ پر ہراسانی سے تحفظ کا ایکٹ 2010: ہر ادارے میں تین رکنی انکوائری کمیٹی (کم از کم ایک خاتون) لازم ہے۔ اپیل محتسب کے پاس جاتی ہے۔ [verify]","زنانیاں نوں کم دی تھاں تے تنگی توں تحفظ دا ایکٹ 2010: ہر ادارے وچ تن بندیاں دی انکوائری کمیٹی (گھٹ توں گھٹ اک زنانی) لازم اے۔ اپیل محتسب کول جاندی اے۔ [verify]"],
+steps:[["Write down dates, words used, messages and witnesses.","Give a written complaint to the Inquiry Committee or the employer.","The committee must inquire and report within about 30 days. [verify]","If there is no action or you are unhappy, complain to the Ombudsperson within 30 days. [verify]","You can also file a criminal complaint (for example PPC s.509, insulting modesty)."],
+["تاریخیں، الفاظ، پیغامات اور گواہوں کے نام لکھ لیں۔","انکوائری کمیٹی یا آجر کو تحریری شکایت دیں۔","کمیٹی کو تقریباً 30 دن میں انکوائری مکمل کرنا ہوتی ہے۔ [verify]","کارروائی نہ ہو یا اطمینان نہ ہو تو 30 دن میں محتسب کو شکایت دیں۔ [verify]","آپ فوجداری شکایت بھی کر سکتی ہیں (مثلاً تعزیرات پاکستان دفعہ 509)۔"],
+["تاریخاں، لفظ، پیغام تے گواہاں دے ناں لکھ لوو۔","انکوائری کمیٹی یا مالک نوں لکھ کے شکایت دیو۔","کمیٹی نوں لگ بھگ 30 دناں وچ انکوائری پوری کرنی ہوندی اے۔ [verify]","کارروائی نہ ہووے یا تسلی نہ ہووے تے 30 دناں وچ محتسب نوں شکایت دیو۔ [verify]","فوجداری شکایت وی ہو سکدی اے (مثلاً تعزیرات پاکستان دفعہ 509)۔"]],
+pun:["Minor penalties: censure, stopping promotion or increment, fine. Major penalties: demotion, compulsory retirement, removal or dismissal, fine. PPC s.509: up to 3 years or fine up to Rs 500,000, or both. [verify]","معمولی سزائیں: تنبیہ، ترقی یا انکریمنٹ روکنا، جرمانہ۔ بڑی سزائیں: تنزلی، جبری ریٹائرمنٹ، برطرفی، جرمانہ۔ دفعہ 509: تین سال تک قید یا پانچ لاکھ تک جرمانہ یا دونوں۔ [verify]","ہلکیاں سزاواں: تنبیہ، ترقی یا انکریمنٹ روکنا، جرمانہ۔ وڈیاں سزاواں: تنزلی، جبری ریٹائرمنٹ، برطرفی، جرمانہ۔ دفعہ 509: تن سال تک قید یا پنج لکھ تک جرمانہ یا دوویں۔ [verify]"]},
+{id:"dv",cat:"women",kw:"husband,beat,beating,violence,domestic,abuse,mar,maar,in-laws,تشدد,شوہر,مارپیٹ,سسرال,گھریلو",
+t:["Violence or abuse at home","گھریلو تشدد","گھر وچ مارکٹ یا تشدد"],
+law:["Punjab Protection of Women against Violence Act 2016: protection, residence and monetary relief orders through a District Women Protection Officer and the court. Injuries are also offences under the PPC. [verify]","پنجاب تحفظِ خواتین بمقابلہ تشدد ایکٹ 2016: ڈسٹرکٹ ویمن پروٹیکشن آفیسر اور عدالت کے ذریعے تحفظ، رہائش اور مالی امداد کے احکامات۔ زخم پہنچانا تعزیرات پاکستان میں بھی جرم ہے۔ [verify]","پنجاب زنانیاں دے تحفظ دا ایکٹ 2016: ڈسٹرکٹ ویمن پروٹیکشن آفیسر تے عدالت راہیں تحفظ، رہائش تے مالی مدد دے حکم۔ زخمی کرنا تعزیرات پاکستان وچ وی جرم اے۔ [verify]"],
+steps:[["If you are in danger, call 15 or 1122 and move to a safe place.","Get a medical examination and keep the report.","Call the women’s helpline 1043 or go to the District Women Protection Officer or a Violence Against Women Centre. [verify]","An application is sent to the court for a protection, residence or monetary order.","For injuries or threats, also ask for an FIR under the PPC."],
+["خطرہ ہو تو 15 یا 1122 پر کال کریں اور محفوظ جگہ چلی جائیں۔","طبی معائنہ کروائیں اور رپورٹ سنبھال کر رکھیں۔","خواتین ہیلپ لائن 1043 پر کال کریں یا ڈسٹرکٹ ویمن پروٹیکشن آفیسر یا وائلنس اگینسٹ ویمن سنٹر جائیں۔ [verify]","عدالت کو تحفظ، رہائش یا مالی امداد کے حکم کے لیے درخواست بھیجی جاتی ہے۔","زخم یا دھمکی ہو تو تعزیرات پاکستان کے تحت ایف آئی آر بھی کروائیں۔"],
+["خطرہ ہووے تے 15 یا 1122 تے فون کرو تے محفوظ تھاں چلی جاؤ۔","طبی معائنہ کراؤ تے رپورٹ سانبھ کے رکھو۔","زنانیاں دی ہیلپ لائن 1043 تے فون کرو یا ڈسٹرکٹ ویمن پروٹیکشن آفیسر یا وائلنس اگینسٹ ویمن سنٹر جاؤ۔ [verify]","عدالت نوں تحفظ، رہائش یا مالی مدد دے حکم لئی درخواست بھیجی جاندی اے۔","زخم یا دھمکی ہووے تے تعزیرات پاکستان تحت ایف آئی آر وی کرواؤ۔"]],
+pun:["Violating a court protection order can lead to imprisonment and fine under the Act; hurt and assault carry separate PPC punishments. [verify exact terms]","عدالتی حکم کی خلاف ورزی پر ایکٹ کے تحت قید اور جرمانہ ہو سکتا ہے۔ ضرب اور حملے کی الگ سزائیں تعزیرات پاکستان میں ہیں۔ [verify]","عدالتی حکم دی خلاف ورزی تے ایکٹ تحت قید تے جرمانہ ہو سکدا اے۔ مارکٹ دیاں وکھریاں سزاواں تعزیرات پاکستان وچ نیں۔ [verify]"]},
+{id:"rights",cat:"rights",kw:"right,rights,arrest,arrested,detained,illegal,article,court,writ,حق,حقوق,گرفتار,غیر قانونی,رٹ",
+t:["My fundamental right was violated or I was arrested","میرے بنیادی حق کی خلاف ورزی ہوئی یا گرفتاری ہوئی","میرے بنیادی حق دی خلاف ورزی ہوئی یا گرفتاری ہوئی"],
+law:["Constitution of Paki
