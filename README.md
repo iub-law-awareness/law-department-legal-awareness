@@ -1,1 +1,1 @@
-# law-department-legal-awareness
+# Qanoon_rehnuma
